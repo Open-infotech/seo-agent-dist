@@ -1,28 +1,28 @@
 Architectures: amd64 arm64
 Codename: noble
 Components: main
-Date: Tue, 08 Dec 2026 08:50:31 +0000
+Date: Tue, 08 Dec 2026 09:17:25 +0000
 Description: SEO Agentic System
 Label: seo-agent
 Origin: Open Infotech
 Suite: noble
 MD5Sum:
- 274e52341729239e43b1daa94e391f68             1112 main/binary-amd64/Packages
- d3cc2ef3cd818e2dd8b6bb41ee7ec91a              739 main/binary-amd64/Packages.gz
- 5e36016f16eed8b298bbc23366c74fe8             1112 main/binary-arm64/Packages
- 5fe9eb85cb5fb49cebfb98dc76a2be1b              736 main/binary-arm64/Packages.gz
+ 997b777ec5b94907bef792173dbcabdf             2226 main/binary-amd64/Packages
+ 312246e52f4cad08510e026e11855eff              952 main/binary-amd64/Packages.gz
+ 6e42fe7c62518bd37e46aa2ecc6aaef4             2226 main/binary-arm64/Packages
+ af9914212551f8de27363306bd0680b0              951 main/binary-arm64/Packages.gz
 SHA1:
- 29682a740bd82a2823c7585afdeeaf53c9396ebe             1112 main/binary-amd64/Packages
- ec0c5f1824298439ed99ad35386b276c0adb010b              739 main/binary-amd64/Packages.gz
- 5a86ea3e04e5c961834bf9c308abb18d8b0b2521             1112 main/binary-arm64/Packages
- 07af3e8f3b5ea8321652c128c152b92094200ea5              736 main/binary-arm64/Packages.gz
+ f14155decdadd5f98e449d408e9eb31db4b1ef9b             2226 main/binary-amd64/Packages
+ 72096e67bb04db0315b66ce261b3480388de7265              952 main/binary-amd64/Packages.gz
+ 28cb2b9690f08c28f0982aefb590f57ba3be3094             2226 main/binary-arm64/Packages
+ 33549f68b3dde76259e3ea7bd36f37c2cfbe2d56              951 main/binary-arm64/Packages.gz
 SHA256:
- d74c3e0fb9f548dce3d9e88dc0d776b0b434ff5631e2119e9eeb7639a9321278             1112 main/binary-amd64/Packages
- cca8c92bdaacb10ab213a0f5a9be92cd4136aa9b8992ac9d36b70990b1d3eb41              739 main/binary-amd64/Packages.gz
- 7dcfe750fe8e9123694f369812b200e647f726c7b59abdfe56edf8748fe1bd8b             1112 main/binary-arm64/Packages
- a8f1b5f2aaf8a616d56b7797f2d00845b7ecfe800659358b9a67cb8a3d58c853              736 main/binary-arm64/Packages.gz
+ 5e0e713bdab8a7e000e3cc14bdd0ed7aeb5e67b0829a20ffdd1cc6407e0770a2             2226 main/binary-amd64/Packages
+ 0877ad911fe4f998b03fbc4d51d86f8a35fa8322e0e3f518d48e78a9ae87096a              952 main/binary-amd64/Packages.gz
+ a49463877158a921be2462b157c024cf2fd37824db11ccf8f116db382c4d9877             2226 main/binary-arm64/Packages
+ 6de3c59673ea169a2e25f70b1e2cc92e1e0e46e72866c4044855b8bdb6a9b5ca              951 main/binary-arm64/Packages.gz
 SHA512:
- be368e333fe6cbca4c29e6da497e50cfc50179ec1ac9bd26ffee5125ff630582cf86975ceb17b770f43e50888fdf230c0bda5864a01edf329d70037edf3d37c4             1112 main/binary-amd64/Packages
- 46db4c69aac9278b68ca83d7c904ccf9bf542cdd5ec68590e1d6913e90ec06278dbf599e3d825ae84ce88893c64004b3add4f3e2face61b9487d229f4b410f2e              739 main/binary-amd64/Packages.gz
- 9297e01f06e5d30dc74cb4f9f6406d1656b075b7f265bb62d94e171781b72243d480c7d543c078020ab3704139c3bdf89a3d7ea3cbee237d5d34e2e829190ff7             1112 main/binary-arm64/Packages
- fda9bb0cdeff150dfbc876818f836da331ca2d83536327ae59a957aed41f38c0cb6655447fceaebe8b0c19e3880bdd884ff4d39d07660faa9daa5c3b197b5334              736 main/binary-arm64/Packages.gz
+ 656972bf1ee4554135565f9115d60c322e3cdeeb2443512c9d9a80d3698e664ecb8fef72ba566f0269eaaa22f50d7261e6c290cbb518ef4bb72d88c6e6c3939f             2226 main/binary-amd64/Packages
+ 49ea1f09b997f4ea713a35e7415aea90b35227beb162fa4c467297fc5b01fabdd2411fd3be3e17db3335d26190ba011b201c0b0288c7952f8285f583df0f421c              952 main/binary-amd64/Packages.gz
+ af0f7e7ecbc0dc120eee882dcbaeda2f24db48067da686b17b5440dbc5813811d3dbd8fe811bf29ca3e37e46579551bfebf86cdfc53f936cf4da1d31079b8701             2226 main/binary-arm64/Packages
+ 7fb8c11d150e6ecf1e944237221848f9735ee37060eec68a6da5588b6e3d5e07ed01f515e004f76251b4d3f7c55841663c7f3ae9912123f551b971403d5c0d46              951 main/binary-arm64/Packages.gz

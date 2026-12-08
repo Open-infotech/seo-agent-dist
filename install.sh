@@ -4,9 +4,9 @@
 #   curl -fsSL https://open-infotech.github.io/seo-agent-dist/install.sh | sudo bash
 #
 # Adds the repository's signing key (checked against the fingerprint below) and source, installs seo-agent,
-# then runs `seo-agent configure`. Later releases arrive with `sudo apt upgrade`.
+# starts it and prints the web setup link: everything else is set up in the browser. Later releases arrive with `sudo apt upgrade`.
 # release.yml fills in https://open-infotech.github.io/seo-agent-dist and 49342C4288DCC874D9F5DA7BA4C518AE0767C518 when it publishes this file.
-#   SEO_NO_CONFIGURE=1   install only; run `sudo seo-agent configure` yourself
+#   SEO_CONFIGURE=1      ask the terminal configure questions instead (hangs under sudo-rs when piped)
 set -euo pipefail
 
 main() {
@@ -58,14 +58,30 @@ EOF
   apt-get update -qq
   apt-get install -y seo-agent
 
-  if [ "${SEO_NO_CONFIGURE:-0}" = "1" ]; then
-    echo "Installed. Next: sudo seo-agent configure && sudo systemctl start seo-agent"
-  elif [ -e /dev/tty ] && : </dev/tty 2>/dev/null; then
-    # stdin is this script (curl | bash): configure asks its questions on the terminal
-    # configure offers to start the service and then checks it
-    seo-agent configure </dev/tty
+  # Setup happens in the browser: postinst has provisioned the database, started the service and minted a one-time
+  # setup code. Asking questions here is opt-in only (SEO_CONFIGURE=1): under `curl | sudo bash` stdin is this script,
+  # and sudo-rs (Ubuntu 26.04+) suspends a command that reads /dev/tty instead.
+  if [ "${SEO_CONFIGURE:-0}" = "1" ] && [ -e /dev/tty ] && : </dev/tty 2>/dev/null; then
+    seo-agent configure </dev/tty   # offers to start the service and then checks it
+    return 0
+  fi
+  echo
+  if ! systemctl is-active --quiet seo-agent.service; then
+    echo "Installed, but the service is not running. See what is wrong and repair it with:"
+    echo "    sudo seo-agent fix"
+  elif [ -s /var/lib/seo-agent/setup.token ]; then
+    echo "Installed and running. Finish the setup in your browser (accept the self-signed certificate once):"
+    echo
+    echo "    $(seo-agent setup-link)"
+    echo
+    echo "Licence, owner account, site, keywords and API keys are all asked for there."
+    echo "Prefer the terminal?  sudo seo-agent configure      Lost the link?  sudo seo-agent setup-link"
   else
-    echo "Installed. No terminal to ask questions on: run  sudo seo-agent configure  then  sudo systemctl start seo-agent"
+    # already set up (no setup code left): setup-link would mint a new one, so build the portal address here
+    local ip port
+    ip=$(sed -n 's/^SEO_PUBLIC_IP=//p' /etc/seo-agent/seo.env 2>/dev/null | tail -1 | tr -d '"')
+    port=$(sed -n 's/^SEO_HTTP_PORT=//p' /etc/seo-agent/seo.env 2>/dev/null | tail -1 | tr -d '"')
+    echo "Installed and running: https://${ip:-$(hostname -I | awk '{print $1}')}:${port:-6587}"
   fi
 }
 
