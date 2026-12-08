@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: resolute
+Components: main
+Date: Tue, 08 Dec 2026 08:50:32 +0000
+Description: SEO Agentic System
+Label: seo-agent
+Origin: Open Infotech
+Suite: resolute
+MD5Sum:
+ 9f5035c83b690084e522f0a846bcb8e3             1115 main/binary-amd64/Packages
+ 57517366e4bdb8b3700cc3ee9a4a1643              741 main/binary-amd64/Packages.gz
+ 8949ea532b9dbc8179c251196091357d             1115 main/binary-arm64/Packages
+ 35ee6339fe48fc5b687b939772d9bbd1              739 main/binary-arm64/Packages.gz
+SHA1:
+ 93d994bfc14eceb84d5843ab72f5105af75e954e             1115 main/binary-amd64/Packages
+ 579cacbc97fd6ab775c6349ca7a6bf696961666b              741 main/binary-amd64/Packages.gz
+ 75c64c229f4eeac3044e476aed07fb9694731b89             1115 main/binary-arm64/Packages
+ 1cfb4913f6ee5f9be3303b0bb0edfee71dd87405              739 main/binary-arm64/Packages.gz
+SHA256:
+ 08eca5ca66d2626374360857ef295c3eb0b5dc8de9469f5fa5c3b8b0c447f276             1115 main/binary-amd64/Packages
+ 71338c11d814f35a49a90e900239a5760ebd8f80cee7543d42879fcd03a4ef6e              741 main/binary-amd64/Packages.gz
+ 25596dccb0724bc7a0a52fbc0e3a70308c99b864d66a51e1bf6157bedd79a30d             1115 main/binary-arm64/Packages
+ aec6e0540133dfbb7f98b0e6523281e88b2359f0c78219be4eed077cd2e74b49              739 main/binary-arm64/Packages.gz
+SHA512:
+ 7334b3ec1f5fff2493c34567c0a852666537dceacba66402a15d4290126f46c43aafc17802059f6892fba909a87bbfcda65794ba1fe27552f21cccf67a438215             1115 main/binary-amd64/Packages
+ 93f05479dd19b0932160e0f5af2f0f206fcd385668f4a68364012bd8eaeba566d3fc0cfe2f499e8880ac58e93fe6f46d943b9033620fdcaed966e3c870a746ee              741 main/binary-amd64/Packages.gz
+ 9ce243237dea7abbbef01f55883e1ba9713d9d3538c9923b4fab4cf238cfc54b41672cd3684fa63b52ac152b1e85a03c506f0ab8797f8ce65654fd279843028d             1115 main/binary-arm64/Packages
+ b7aaaa92f78f8812a3aa84a9519fa994cc0d5ec89a7dec354eb5cadb8d83596dfa0e8e0dc13c6f70d5fac55f5c8c18d8a82effac0dbc4dd3edf1c320a9ffd700              739 main/binary-arm64/Packages.gz

@@ -1,0 +1,2 @@
+noble 24.04 amd64 arm64
+resolute 26.04 amd64 arm64

@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: noble
+Components: main
+Date: Tue, 08 Dec 2026 08:50:31 +0000
+Description: SEO Agentic System
+Label: seo-agent
+Origin: Open Infotech
+Suite: noble
+MD5Sum:
+ 274e52341729239e43b1daa94e391f68             1112 main/binary-amd64/Packages
+ d3cc2ef3cd818e2dd8b6bb41ee7ec91a              739 main/binary-amd64/Packages.gz
+ 5e36016f16eed8b298bbc23366c74fe8             1112 main/binary-arm64/Packages
+ 5fe9eb85cb5fb49cebfb98dc76a2be1b              736 main/binary-arm64/Packages.gz
+SHA1:
+ 29682a740bd82a2823c7585afdeeaf53c9396ebe             1112 main/binary-amd64/Packages
+ ec0c5f1824298439ed99ad35386b276c0adb010b              739 main/binary-amd64/Packages.gz
+ 5a86ea3e04e5c961834bf9c308abb18d8b0b2521             1112 main/binary-arm64/Packages
+ 07af3e8f3b5ea8321652c128c152b92094200ea5              736 main/binary-arm64/Packages.gz
+SHA256:
+ d74c3e0fb9f548dce3d9e88dc0d776b0b434ff5631e2119e9eeb7639a9321278             1112 main/binary-amd64/Packages
+ cca8c92bdaacb10ab213a0f5a9be92cd4136aa9b8992ac9d36b70990b1d3eb41              739 main/binary-amd64/Packages.gz
+ 7dcfe750fe8e9123694f369812b200e647f726c7b59abdfe56edf8748fe1bd8b             1112 main/binary-arm64/Packages
+ a8f1b5f2aaf8a616d56b7797f2d00845b7ecfe800659358b9a67cb8a3d58c853              736 main/binary-arm64/Packages.gz
+SHA512:
+ be368e333fe6cbca4c29e6da497e50cfc50179ec1ac9bd26ffee5125ff630582cf86975ceb17b770f43e50888fdf230c0bda5864a01edf329d70037edf3d37c4             1112 main/binary-amd64/Packages
+ 46db4c69aac9278b68ca83d7c904ccf9bf542cdd5ec68590e1d6913e90ec06278dbf599e3d825ae84ce88893c64004b3add4f3e2face61b9487d229f4b410f2e              739 main/binary-amd64/Packages.gz
+ 9297e01f06e5d30dc74cb4f9f6406d1656b075b7f265bb62d94e171781b72243d480c7d543c078020ab3704139c3bdf89a3d7ea3cbee237d5d34e2e829190ff7             1112 main/binary-arm64/Packages
+ fda9bb0cdeff150dfbc876818f836da331ca2d83536327ae59a957aed41f38c0cb6655447fceaebe8b0c19e3880bdd884ff4d39d07660faa9daa5c3b197b5334              736 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRJNCxCiNzIdNn12nukxRiuB2fFGAUCaxfE1wAKCRCkxRiuB2fF
+GBGsAQClL1PcmFMbukOYQM1/i3GRYWFeEfl84HTVvKsqG5zx0wEA2mZNdU+oXQGP
+h85VzWwv5ZDyxVIrT854yMI0usLeSAA=
+=oom0
+-----END PGP SIGNATURE-----
