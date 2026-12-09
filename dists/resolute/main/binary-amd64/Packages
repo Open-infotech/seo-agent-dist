@@ -88,19 +88,19 @@ Description: SEO Agentic System (packaged)
 
 Package: seo-agent
 Architecture: amd64
-Version: 2.0.9
+Version: 2.0.14
 Priority: optional
 Section: web
 Maintainer: Open Infotech <vik@open-infotech.com>
-Installed-Size: 51568
+Installed-Size: 52812
 Depends: libc6, libstdc++6, python3 (>= 3.14), python3 (<< 3.15), python3-psycopg2, python3-dotenv, python3-pydantic, openssl, ca-certificates, git, postgresql, postgresql-client, sudo
 Recommends: ffmpeg
-Filename: pool/resolute/seo-agent_2.0.9_amd64.deb
-Size: 12073508
-MD5sum: a110fee0565f29953f2e99a8f4397053
-SHA1: e156728e7617d96087f4c995a33d5b0bb80674c5
-SHA256: f1c80177b2c8fb9bb61d34a673c60f8e8693149073ac72092f3552ceb87c25a6
-SHA512: ff1c67dce1d8910659a9175c7f334bc9bf7702824ed6048ff3a276721b8c8a8cb346fd40af013728a1738258f6fb51c7f973a838d37ac9c099862a1dd7577b7c
+Filename: pool/resolute/seo-agent_2.0.14_amd64.deb
+Size: 12547066
+MD5sum: fe3c3b6856b86c7cbe5e9635cdfcaa74
+SHA1: b54d82644205b82d9894862e98b40c675326f797
+SHA256: 00f9de32a3653d80b1394ce0e8812d06f3731c8a9bf8161f89c780a1f217179e
+SHA512: 38da42a370829c2f9aaf9fba70f2f1d55381516f5fad4f47b475910c49727537de65a9726a3f55236768bf6aff635b07375498d8b5fd75bcbed7a0e1c078c4f8
 Description: SEO Agentic System (packaged)
  Self-contained OTP release of the SEO Agentic System. Bundles its own Erlang
  runtime; Elixir source is compiled to debug-stripped BEAM bytecode, Python
