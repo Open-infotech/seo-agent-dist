@@ -66,6 +66,28 @@ Description: SEO Agentic System (packaged)
 
 Package: seo-agent
 Architecture: arm64
+Version: 2.0.13
+Priority: optional
+Section: web
+Maintainer: Open Infotech <vik@open-infotech.com>
+Installed-Size: 50088
+Depends: libc6, libstdc++6, python3 (>= 3.14), python3 (<< 3.15), python3-psycopg2, python3-dotenv, python3-pydantic, openssl, ca-certificates, git, postgresql, postgresql-client, sudo
+Recommends: ffmpeg
+Filename: pool/resolute/seo-agent_2.0.13_arm64.deb
+Size: 12518722
+MD5sum: 225fe9199e8808399e07cf0b70b2bfec
+SHA1: 19c21ea56e90386590f929c7c8941402349b925b
+SHA256: 8c16f733d0057812ac97ae4625b58221e4c4fc2f4b2792a83ae5251601ec081b
+SHA512: 826d151bab9d487dd7e14af45fa5af6094961c5f89f4f26b344e346873176fa52e4297bf89769ea961e9d44850e7c580c573fe018fac08393db5848164bca7e1
+Description: SEO Agentic System (packaged)
+ Self-contained OTP release of the SEO Agentic System. Bundles its own Erlang
+ runtime; Elixir source is compiled to debug-stripped BEAM bytecode, Python
+ tools ship as sourceless .pyc, and the skill, policy, schema and tool assets
+ ship encrypted. The service fetches its decryption key from a licence server
+ at start-up and decrypts into RAM.
+
+Package: seo-agent
+Architecture: arm64
 Version: 2.0.9
 Priority: optional
 Section: web
