@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: noble
 Components: main
-Date: Wed, 09 Dec 2026 11:04:36 +0000
+Date: Thu, 17 Dec 2026 07:16:59 +0000
 Description: SEO Agentic System
 Label: seo-agent
 Origin: Open Infotech
 Suite: noble
 MD5Sum:
- dd83cd471eacfd4da9c2926ef13a6cf1             5570 main/binary-amd64/Packages
- d86ef91775f8caa168cedd8dad606048             1535 main/binary-amd64/Packages.gz
- 98d1faaef62d59f733b6a1bb48689473             5570 main/binary-arm64/Packages
- e4849993d7b55f60df8f9f5ff77e9825             1536 main/binary-arm64/Packages.gz
+ a8983e07f338ae8c32fe3920524696d4             5570 main/binary-amd64/Packages
+ 33ec3a15bb2b99b44aee8c344c6b4292             1531 main/binary-amd64/Packages.gz
+ fedd1ca249b8bdc56127130e2cc05c6c             5570 main/binary-arm64/Packages
+ 41224d033c669dbdd81df1472eb8d696             1541 main/binary-arm64/Packages.gz
 SHA1:
- ac6d39afc3189fdaa56df049bc048e27b667fa45             5570 main/binary-amd64/Packages
- c6867834c333a020ade5c8e8be06360354b2aa24             1535 main/binary-amd64/Packages.gz
- e199410b91f01273fc33affe4a23dab90afd70d7             5570 main/binary-arm64/Packages
- 16959c4750b4de0597a375173b9139df7a20b891             1536 main/binary-arm64/Packages.gz
+ 5e93f1cfb21a68d418e274a4f06bcd4546d190f1             5570 main/binary-amd64/Packages
+ e039ff994ee17e6c7c82afc103e0acc639bdc109             1531 main/binary-amd64/Packages.gz
+ 047c83eb230d687a897b57e4488518e794328e16             5570 main/binary-arm64/Packages
+ 73883a06f9c8d55a327225cbe4c9d7108bd38e53             1541 main/binary-arm64/Packages.gz
 SHA256:
- 56ddbf4ceeae84b0773ad3c8f61c1a5ec57f2b6eb8b55cdd39dacf65bcaae9c9             5570 main/binary-amd64/Packages
- 8d98704d351011b7187fdecac4c5d956ee67fe3a92b3adc6ccbe33839fd2e157             1535 main/binary-amd64/Packages.gz
- 7f555ce33b37cf068eb4af844c83acb05883b3d611ece5a45aceea1d10350fe0             5570 main/binary-arm64/Packages
- 6e2d8402a6d56b333356c7badd13dc38c334382740589868d4b0c2da13a01756             1536 main/binary-arm64/Packages.gz
+ 00a4bb90f53cf60e1f7bcb73121668cf94cb4bddead6023bc6cbf90a5047e2c5             5570 main/binary-amd64/Packages
+ 145a4bad22201486e8bb6bedb3a878f3595d5b140e249e743c2c075e80af79f8             1531 main/binary-amd64/Packages.gz
+ 133c2fce7f90518d4a7b8f2865cf51d168cb548f8074704112b36c375ba3da76             5570 main/binary-arm64/Packages
+ d92e495da8786ae048a2949ebe37451ccb82ceb2ac625c7e0a024eac38d9ce70             1541 main/binary-arm64/Packages.gz
 SHA512:
- 9be21c47d6ab491854ad56bc502373dd909bc503b472787b2befebd5673b27dfd2a8034cc66a2e3a38556f600f5115b4ab1ba225d2864b8c1af9cc3e976a0b4b             5570 main/binary-amd64/Packages
- 68752fae25893d4b748304a7d20e7c807f300a1c62d3f04252e73fc17c7c576bddcb6abdfb99c738859fd8f113494d1c516e1210b2f858bac759c748a4b9de57             1535 main/binary-amd64/Packages.gz
- 06038173b012d69e58bda091c829f07e79f5eaf4d2d42640d318926443227f2a0c12f4854c948177305af6fc3d89b1b4a37ff120127a6cb9c85e2cbc526a78c5             5570 main/binary-arm64/Packages
- ce6b6cb63096751a73e0ddc53e413da9afc461038f4eec25ad87e57dd3472c8645ffbe682e2c852d445bea2f4711490a1fedc599a8bdf7918aeea7ad55381194             1536 main/binary-arm64/Packages.gz
+ cb279c5ed4313fd5bd18e01d5bc1053b0c969642929a672623147a550b9c53beaa8dcc7bcbd3e1f1a550ac422a89a6e4cb6cd396669f83edf6c2941bf8c15fbf             5570 main/binary-amd64/Packages
+ bec7d4de52a4772ad084b547ce9b73b710816c8e656b129308fd912031dc0d0402035b3211aa4ab901164864a5fac24f91d8e7e876333b8af46e1a4f1d409e14             1531 main/binary-amd64/Packages.gz
+ 9b8bd91647c5b782ad2c67a203e1e845fbc63fcb94aea523badae0c4ec9418e562d2e660bd31121b6e87ee4d371074fe9556cfdada769bfa648993b77c4e8614             5570 main/binary-arm64/Packages
+ a9253611e156b58bd14e9a72fc5c0c0e4b8515d9a36ae60569344c79c7afe3883785d329596647ec8471211148338854799b17f68a5d440bf1722a23954aba8a             1541 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRJNCxCiNzIdNn12nukxRiuB2fFGAUCaxk1xAAKCRCkxRiuB2fF
-GPPcAQDkxb9qIYSIYqXZWm4Ib2OJOTQOPJ4gfRyXyoTN/Y5lHgD+LAwbt4Sew62P
-VXQXytrjd42Ei1oGZ4LoLYl5stmZWg8=
-=NIwT
+iHUEARYKAB0WIQRJNCxCiNzIdNn12nukxRiuB2fFGAUCayOMawAKCRCkxRiuB2fF
+GNUPAP9ks96RFxzYcGYDGHHBjolJK+/4giZ3Pzusci9Glsb4mAD9F3aujlh17fmL
+fQBXu/0AwsLkozmJ/WUfGKxJM3fa8gk=
+=h829
 -----END PGP SIGNATURE-----
