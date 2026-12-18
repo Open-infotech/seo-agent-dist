@@ -202,7 +202,7 @@
     .ticks { list-style: none; padding: 0; margin: 24px 0 0; }
     .ticks li { display: flex; gap: 10px; padding: 8px 0; color: var(--soft); font-size: 16px; }
     .ticks li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 8px var(--ok); }
-    form.lead { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    form.lead { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .field { display: flex; flex-direction: column; gap: 6px; }
     .field.full { grid-column: 1 / -1; }
     .field label { font-size: 13px; color: var(--mute); }
@@ -532,8 +532,9 @@
             <select id="f-need" name="interest"><option>Free SEO and AI check</option><option>A licence for my team</option><option>A demo</option></select></div>
           <div class="field full"><label for="f-msg">Anything we should know? (optional)</label><textarea id="f-msg" name="message" placeholder="Goals, markets, competitors..."></textarea></div>
           <button class="pill" type="submit">Send me my free check</button>
-          <p class="form-ok" role="status">Thanks. Your email app has opened with your details. Press send and we will be in touch within one working day.</p>
-          <p class="form-note">Opens your email app with your details filled in.</p>
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+          <p class="form-ok" role="status"></p>
+          <p class="form-note">We reply within one working day. No spam, ever.</p>
         </form>
       </div>
     </div>
@@ -862,17 +863,29 @@ sudo apt install --only-upgrade seo-agent</code></pre></div>
       });
     });
 
-    // lead form: opens the visitor's email app with their details filled in
-    const form = document.getElementById('leadForm');
-    form.addEventListener('submit', (e) => {
+    // lead form: sent through FormSubmit, which emails each lead to LEAD_TO
+    const form = document.getElementById('leadForm'), okMsg = form.querySelector('.form-ok'), btn = form.querySelector('button[type=submit]');
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const f = new FormData(form);
       for (const el of form.querySelectorAll('[required]')) { if (!el.value.trim()) { el.focus(); return; } }
+      const f = new FormData(form);
       if (!/^\S+@\S+\.\S+$/.test(f.get('email'))) { form.querySelector('#f-email').focus(); return; }
-      const subject = `${f.get('interest')}: ${f.get('website')}`;
-      const body = `Name: ${f.get('name')}\nEmail: ${f.get('email')}\nWebsite: ${f.get('website')}\nInterested in: ${f.get('interest')}\n\n${f.get('message') || ''}`;
-      location.href = `mailto:${LEAD_TO}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      form.classList.add('sent');
+      if (f.get('_honey')) return;
+      const data = {
+        name: f.get('name'), email: f.get('email'), website: f.get('website'), interest: f.get('interest'), message: f.get('message') || '',
+        _subject: `New SEO Agent lead: ${f.get('interest')} (${f.get('website')})`, _replyto: f.get('email'), _template: 'table', _captcha: 'false',
+      };
+      btn.disabled = true; btn.textContent = 'Sending...';
+      try {
+        const r = await fetch(`https://formsubmit.co/ajax/${LEAD_TO}`, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'failed');
+        okMsg.textContent = 'Thanks! We have your details and will be in touch within one working day.';
+        form.classList.add('sent'); form.reset(); btn.textContent = 'Sent';
+      } catch (err) {
+        okMsg.textContent = 'Sorry, that did not go through. Please email us at ' + LEAD_TO + '.';
+        form.classList.add('sent'); btn.disabled = false; btn.textContent = 'Send me my free check';
+      }
     });
   </script>
 </body>
