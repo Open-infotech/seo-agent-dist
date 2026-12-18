@@ -877,13 +877,15 @@ sudo apt install --only-upgrade seo-agent</code></pre></div>
       };
       btn.disabled = true; btn.textContent = 'Sending...';
       try {
-        const r = await fetch(`https://formsubmit.co/ajax/${LEAD_TO}`, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+        const ctl = new AbortController(); const tid = setTimeout(() => ctl.abort(), 15000);
+        const r = await fetch(`https://formsubmit.co/ajax/${LEAD_TO}`, { signal: ctl.signal, method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+        clearTimeout(tid);
         const j = await r.json().catch(() => ({}));
         if (!r.ok || String(j.success) === 'false') { console.warn('Lead form:', r.status, j.message || ''); if (!/activat/i.test(j.message || '')) throw new Error(j.message || 'failed'); }
         okMsg.textContent = 'Thanks! We have your details and will be in touch within one working day.';
         form.classList.add('sent'); form.reset(); btn.textContent = 'Sent';
       } catch (err) {
-        okMsg.textContent = 'Sorry, that did not go through. Please email us at ' + LEAD_TO + '.';
+        okMsg.innerHTML = 'Sorry, that did not go through. Please email us at <a href="mailto:' + LEAD_TO + '?subject=' + encodeURIComponent(data._subject) + '" style="color:#fff;text-decoration:underline">' + LEAD_TO + '</a>.';
         form.classList.add('sent'); btn.disabled = false; btn.textContent = 'Send me my free check';
       }
     });
