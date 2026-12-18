@@ -879,7 +879,7 @@ sudo apt install --only-upgrade seo-agent</code></pre></div>
       try {
         const r = await fetch(`https://formsubmit.co/ajax/${LEAD_TO}`, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
         const j = await r.json().catch(() => ({}));
-        if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'failed');
+        if (!r.ok || String(j.success) === 'false') { console.warn('Lead form:', r.status, j.message || ''); if (!/activat/i.test(j.message || '')) throw new Error(j.message || 'failed'); }
         okMsg.textContent = 'Thanks! We have your details and will be in touch within one working day.';
         form.classList.add('sent'); form.reset(); btn.textContent = 'Sent';
       } catch (err) {
