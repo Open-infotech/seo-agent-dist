@@ -70,9 +70,12 @@ EOF
     echo "Installed, but the service is not running. See what is wrong and repair it with:"
     echo "    sudo seo-agent fix"
   elif [ -s /var/lib/seo-agent/setup.token ]; then
-    echo "Installed and running. Finish the setup in your browser (accept the self-signed certificate once):"
+    echo "Installed and running. Finish the setup in your browser:"
     echo
     echo "    $(seo-agent setup-link)"
+    echo
+    echo "Your browser will say the connection is not private. That is expected: this server made its own certificate."
+    echo "Choose Advanced, then Continue (or Accept the risk). It asks only the first time."
     echo
     echo "Licence, owner account, site, keywords and API keys are all asked for there."
     echo "Prefer the terminal?  sudo seo-agent configure      Lost the link?  sudo seo-agent setup-link"
@@ -82,6 +85,18 @@ EOF
     ip=$(sed -n 's/^SEO_PUBLIC_IP=//p' /etc/seo-agent/seo.env 2>/dev/null | tail -1 | tr -d '"')
     port=$(sed -n 's/^SEO_HTTP_PORT=//p' /etc/seo-agent/seo.env 2>/dev/null | tail -1 | tr -d '"')
     echo "Installed and running: https://${ip:-$(hostname -I | awk '{print $1}')}:${port:-6587}"
+  fi
+  swap_note
+}
+
+# A small server without swap can run out of memory during long jobs. Adding it changes the disk, so it is only offered.
+swap_note() {
+  local mem swap
+  mem=$(awk '/^MemTotal:/{print $2}' /proc/meminfo 2>/dev/null); swap=$(awk '/^SwapTotal:/{print $2}' /proc/meminfo 2>/dev/null)
+  if [ "${mem:-0}" -gt 0 ] && [ "$mem" -lt 7500000 ] && [ "${swap:-0}" -eq 0 ]; then
+    echo
+    echo "Recommended: this server has little memory and no swap space, so long jobs may be stopped. To add 4 GB, run:"
+    echo "    sudo sh -c 'fallocate -l 4G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile && echo \"/swapfile none swap sw 0 0\" >> /etc/fstab'"
   fi
 }
 
