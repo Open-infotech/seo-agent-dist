@@ -1,27 +1,5 @@
 Package: seo-agent
 Architecture: amd64
-Version: 2.0.18
-Priority: optional
-Section: web
-Maintainer: Open Infotech <vik@open-infotech.com>
-Installed-Size: 52800
-Depends: libc6, libstdc++6, python3 (>= 3.12), python3 (<< 3.13), python3-psycopg2, python3-dotenv, python3-pydantic, openssl, ca-certificates, git, postgresql, postgresql-client, sudo
-Recommends: ffmpeg
-Filename: pool/noble/seo-agent_2.0.18_amd64.deb
-Size: 12502800
-MD5sum: 639cf9674753d6643cecfd77a241044e
-SHA1: 136506db1ab0113a36340141d2c52ab5fbca4a6d
-SHA256: 6009c9ed2d9c99d7f4ed004e4214e53e5c5ef6d7cc20971ad203ff8ce7b476ae
-SHA512: 4e7643a5a331900528dd3ae4c691c2b0a3153d5f84d47446df5a7b425bc65fa870e5e75e69c9f3c24e14f7ea909236c3a4149feb5d1704c062885d5a713f7db5
-Description: SEO Agentic System (packaged)
- Self-contained OTP release of the SEO Agentic System. Bundles its own Erlang
- runtime; Elixir source is compiled to debug-stripped BEAM bytecode, Python
- tools ship as sourceless .pyc, and the skill, policy, schema and tool assets
- ship encrypted. The service fetches its decryption key from a licence server
- at start-up and decrypts into RAM.
-
-Package: seo-agent
-Architecture: amd64
 Version: 2.0.19
 Priority: optional
 Section: web
@@ -101,6 +79,28 @@ MD5sum: ac44d30e5c0b722c12b2ead396a093c4
 SHA1: daa714346ef9df0ebfd1c4aff37e4daeb6e1f2e5
 SHA256: 8a666aff7523ade4fbf4c2c2f07934f774b16b57260ad79379cc9661f7ea4e31
 SHA512: ba8a2bc7bbd87724c576feb9a0d9e4de021b46034cf4bd9c877f1771f8fac6490806f174a2eccbc569d74d508cea924d5e50e7c2e4775ef3a7b293b888a0e966
+Description: SEO Agentic System (packaged)
+ Self-contained OTP release of the SEO Agentic System. Bundles its own Erlang
+ runtime; Elixir source is compiled to debug-stripped BEAM bytecode, Python
+ tools ship as sourceless .pyc, and the skill, policy, schema and tool assets
+ ship encrypted. The service fetches its decryption key from a licence server
+ at start-up and decrypts into RAM.
+
+Package: seo-agent
+Architecture: amd64
+Version: 2.1.2
+Priority: optional
+Section: web
+Maintainer: Open Infotech <vik@open-infotech.com>
+Installed-Size: 53060
+Depends: libc6, libstdc++6, python3 (>= 3.12), python3 (<< 3.13), python3-psycopg2, python3-dotenv, python3-pydantic, openssl, ca-certificates, git, postgresql, postgresql-client, sudo
+Recommends: ffmpeg
+Filename: pool/noble/seo-agent_2.1.2_amd64.deb
+Size: 12625288
+MD5sum: f49696a51f5143d65d640c0079ce5a22
+SHA1: f38546a8b1f5379744e807d7c1e5b76030c0e000
+SHA256: 83fe9a82335d6503c6d412cb7b809775c274454554ab018b38e11ae13bc8e682
+SHA512: 4175ac679e5a2095509986f74d05ea10fa4e0f5782ede499c5272f8b88a587b5bc562bcf9201120d705bfa355926ca265b6f472e137c02e1113738433e5d4610
 Description: SEO Agentic System (packaged)
  Self-contained OTP release of the SEO Agentic System. Bundles its own Erlang
  runtime; Elixir source is compiled to debug-stripped BEAM bytecode, Python
