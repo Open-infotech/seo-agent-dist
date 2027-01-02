@@ -1,28 +1,28 @@
 Architectures: amd64 arm64
 Codename: resolute
 Components: main
-Date: Fri, 01 Jan 2027 05:05:37 +0000
+Date: Sat, 02 Jan 2027 05:25:14 +0000
 Description: SEO Agentic System
 Label: seo-agent
 Origin: Open Infotech
 Suite: resolute
 MD5Sum:
- d58d4d31f4fa51c13447972f078fdd87             5579 main/binary-amd64/Packages
- a3aba08d548e7ae8d026871173d6b9b6             1546 main/binary-amd64/Packages.gz
- f9b7599e0abc5abdf02cb69471796dfb             5579 main/binary-arm64/Packages
- 5caf64420d550590a04d294f6dc166c6             1542 main/binary-arm64/Packages.gz
+ 1caa0be904bc852f42a533f14cf3e3c4             5577 main/binary-amd64/Packages
+ 7f37a9c9d528be120393162c35429847             1549 main/binary-amd64/Packages.gz
+ 8b70776b83b3d213d63e68464da3f11d             5577 main/binary-arm64/Packages
+ 055ad8545d42e01d71222f6f02bcf8bd             1544 main/binary-arm64/Packages.gz
 SHA1:
- 7b62481c6073ea1d7a2edc64bd04ebadb6e910a6             5579 main/binary-amd64/Packages
- 1b33fa6483d887b5afcf075866855107c4cdacb4             1546 main/binary-amd64/Packages.gz
- 31d3ac499c33dcb8870a3431ebe1e31ecfe67737             5579 main/binary-arm64/Packages
- 7eeff0473018d44e89d8c7c93ea7f7f4f8f2eeb5             1542 main/binary-arm64/Packages.gz
+ 33ea5832c3b03699c064366d32deed5651a40a93             5577 main/binary-amd64/Packages
+ c5c5339e66a9120cca2ded8a0e03905266e0b847             1549 main/binary-amd64/Packages.gz
+ 7b3b64c099289b977f4bfb18fefb48a3924e2a74             5577 main/binary-arm64/Packages
+ d0b9b0bbf039a6bdda775c812e8b36fadfa62dc4             1544 main/binary-arm64/Packages.gz
 SHA256:
- 8d9e074e2fe9b764da72e30c29e37ed148abecf771db34cc3dff0fdb66343d94             5579 main/binary-amd64/Packages
- ae83f8a7bbe4412f2d2975c450580ba679c736f9ac28fc8b9dcd53c34d83d17c             1546 main/binary-amd64/Packages.gz
- 820750cd7df9d97d3e6be6325b85afdd2cb87ca317ffa96f5960828befb23e4f             5579 main/binary-arm64/Packages
- bfa1a55721764c02d9ef48b3de86cd5b76770f0535a943915242b74cb7007038             1542 main/binary-arm64/Packages.gz
+ f050e2e5580ff3ea2a314c0ffc9d711ddc01d7c4dbec0c1312c0e0b2c9f1be58             5577 main/binary-amd64/Packages
+ 55145973f4b61bbec0c7c85be8b1bb33c5de2599fa543536e11a73416a680112             1549 main/binary-amd64/Packages.gz
+ ca8c45b93d5e5e1b3383f198fbdd1f5d1ff92379a416d7bb3af3e522b584b39e             5577 main/binary-arm64/Packages
+ a78ecc178081e41ce1ae461691eb03a672f0354404246e177a93c03717f72404             1544 main/binary-arm64/Packages.gz
 SHA512:
- 8ade0b0dd0f6696ea40a1e3f58cd1cf763d398c9c33151db4eea66d883178e5cfa7e0b4ee2c96990c8dc55c3c094f4b6f0c350c8d89017e4765bdf3aa092e08d             5579 main/binary-amd64/Packages
- d87b000d3349f53a07abff56e31f99b277ca7e8ac25347574a478e50a111d3adb9e8d59299d9e583b32d7d33b7baa0fc4fe01449212e58b6f2c573da4f26b1d2             1546 main/binary-amd64/Packages.gz
- 63f2cfa6ab2120b8499aafef67f516eabcb3ef32df72bf6b5fdfe2f9297ba997cace0bd9bdb7b4fe7d92d26e05cb89d4a9c26c7e71723f752ac7c14a8dd22d33             5579 main/binary-arm64/Packages
- fc2ec811640e4d7cc1b69ed05f7b1f9c91f7319e3dce90725f06603a63b6b8cf7d093a2ed272a981ae642ad4f5ff1085ecb4e47cfcdc8fd065df2ad17f4b97ce             1542 main/binary-arm64/Packages.gz
+ 4875b3b18a0438ee22cd1f98eb2f9ae203282e54367d4e549d9d2f897d36e915acad12d4f86334e3785f1f9e288e9396efa5ba7e3e9f9f1cee606358ac830489             5577 main/binary-amd64/Packages
+ 0edea68ae4e800dcf5dd3a0c599ef138126b472765f34f8da75e8d2605449f7b1540eff728354111933fdcc8c8a0584c89d195b2b184094fb36ad6cbb3ed2bf4             1549 main/binary-amd64/Packages.gz
+ 1094392af943d6957db4a9861409bb561087acda0ea2b6ed959bc1c5c924521a06a4528dc58e93ed66ff5ee29096f6c41d31ca2c9d5f0b12c0a54e6baf95da34             5577 main/binary-arm64/Packages
+ 06f7aac2818ac2ced1e64342db07b720393b16620d33da3b9b64b75a2ccdd85368bb6dcb8f5d08ed86dd719421f50b2e3ca124b50e5284b797e84f6cfba7312d             1544 main/binary-arm64/Packages.gz
